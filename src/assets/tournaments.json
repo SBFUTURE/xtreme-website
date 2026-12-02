@@ -11,31 +11,31 @@
             "results": [
               {
                 "name": "Jens Elpers",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Jos Boschmans",
-                "score": 0
+                "score": 137.5
               },
               {
                 "name": "Stephen Bombeke",
-                "score": 0
+                "score": 162.5
               },
               {
                 "name": "Jorben baetens",
-                "score": 0
+                "score": 225
               },
               {
                 "name": "Lander Popieul",
-                "score": 0
+                "score": 150
               },
               {
                 "name": "Lukas De Wael",
-                "score": 0
+                "score": 175
               },
               {
                 "name": "Nono van landuyt",
-                "score": 0
+                "score": 200
               }
             ]
           },
@@ -43,35 +43,39 @@
             "results": [
               {
                 "name": "Senne suys",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Arthur Heremans",
-                "score": 0
+                "score": 150
               },
               {
                 "name": "Bastiaan Seyns",
-                "score": 0
+                "score": 125
               },
               {
                 "name": "Yaro Marissens",
-                "score": 0
+                "score": 137.5
               },
               {
                 "name": "Finn Van den Brande",
-                "score": 0
+                "score": 225
               },
               {
                 "name": "Vic Brondel",
-                "score": 0
+                "score": 175
               },
               {
                 "name": "Siebe Suys",
-                "score": 0
+                "score": 162.5
               },
               {
                 "name": "Mate Papp",
-                "score": 0
+                "score": 112.5
+              },
+              {
+                "name": "Bento Popieul",
+                "score": 200
               }
             ]
           },
@@ -83,11 +87,15 @@
               },
               {
                 "name": "Phebe claes",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Vinciane van Popering",
-                "score": 0
+                "score": 200
+              },
+              {
+                "name": "Gwen Jambé",
+                "score": 225
               }
             ]
           },
@@ -95,19 +103,15 @@
             "results": [
               {
                 "name": "Alessandra Seyns",
-                "score": 0
+                "score": 225
               },
               {
                 "name": "Stella Cappelle De Vos",
-                "score": 0
+                "score": 250
               },
               {
-                "name": "Bento Popieul",
-                "score": 0
-              },
-              {
-                "name": "Gwenael Jambé",
-                "score": 0
+                "name": "Florine Moreel",
+                "score": 200
               }
             ]
           }
@@ -120,15 +124,11 @@
             "results": [
               {
                 "name": "Jens Elpers",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Nono van landuyt",
-                "score": 0
-              },
-              {
-                "name": "Stephen Bombeke",
-                "score": 0
+                "score": 225
               }
             ]
           },
@@ -136,23 +136,31 @@
             "results": [
               {
                 "name": "Arthur Heremans",
-                "score": 0
+                "score": 175
               },
               {
                 "name": "Yaro Marissens",
-                "score": 0
+                "score": 200
               },
               {
                 "name": "Finn Van den Brande",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Vic Brondel",
-                "score": 0
+                "score": 225
               },
               {
-                "name": "Mate Papp - 6 jaar",
-                "score": 0
+                "name": "Mate Papp",
+                "score": 150
+              },
+              {
+                "name": "Bento Popieul",
+                "score": 137.5
+              },
+              {
+                "name": "Lukas Badsico",
+                "score": 162.5
               }
             ]
           },
@@ -160,7 +168,11 @@
             "results": [
               {
                 "name": "Phebe claes",
-                "score": 0
+                "score": 225
+              },
+              {
+                "name": "Gwen Jambé",
+                "score": 250
               }
             ]
           },
@@ -168,19 +180,15 @@
             "results": [
               {
                 "name": "Alessandra Seyns",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Stella Cappelle De Vos",
-                "score": 0
+                "score": 200
               },
               {
-                "name": "Bento Popieul",
-                "score": 0
-              },
-              {
-                "name": "Gwenael Jambé",
-                "score": 0
+                "name": "Florine Moreel",
+                "score": 225
               }
             ]
           }
@@ -193,7 +201,7 @@
             "results": [
               {
                 "name": "Jens Elpers",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Jos Boschmans",
@@ -201,7 +209,7 @@
               },
               {
                 "name": "Jorben baetens",
-                "score": 0
+                "score": 200
               },
               {
                 "name": "Lander Popieul",
@@ -209,11 +217,11 @@
               },
               {
                 "name": "Lukas De Wael",
-                "score": 0
+                "score": 175
               },
               {
                 "name": "Nono van landuyt",
-                "score": 0
+                "score": 225
               }
             ]
           },
@@ -221,35 +229,35 @@
             "results": [
               {
                 "name": "Senne suys",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Arthur Heremans",
-                "score": 0
+                "score": 162.5
               },
               {
                 "name": "Bastiaan Seyns",
-                "score": 0
-              },
-              {
-                "name": "Yaro Marissens",
-                "score": 0
+                "score": 125
               },
               {
                 "name": "Finn Van den Brande",
-                "score": 0
+                "score": 175
               },
               {
                 "name": "Vic Brondel",
-                "score": 0
+                "score": 200
               },
               {
                 "name": "Siebe Suys",
-                "score": 0
+                "score": 150
               },
               {
-                "name": "Mate Papp - 6 jaar",
-                "score": 0
+                "name": "Mate Papp",
+                "score": 137.5
+              },
+              {
+                "name": "Bento Popieul",
+                "score": 225
               }
             ]
           },
@@ -257,11 +265,15 @@
             "results": [
               {
                 "name": "Phebe claes",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Vinciane van Popering",
-                "score": 0
+                "score": 200
+              },
+              {
+                "name": "Gwen Jambé",
+                "score": 225
               }
             ]
           },
@@ -269,19 +281,15 @@
             "results": [
               {
                 "name": "Alessandra Seyns",
-                "score": 0
+                "score": 225
               },
               {
                 "name": "Stella Cappelle De Vos",
-                "score": 0
+                "score": 250
               },
               {
-                "name": "Bento Popieul",
-                "score": 0
-              },
-              {
-                "name": "Gwenael Jambé",
-                "score": 0
+                "name": "Florine Moreel",
+                "score": 200
               }
             ]
           }
@@ -294,31 +302,31 @@
             "results": [
               {
                 "name": "Jens Elpers",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Jos Boschmans",
-                "score": 0
+                "score": 137.5
               },
               {
                 "name": "Stephen Bombeke",
-                "score": 0
+                "score": 175
               },
               {
                 "name": "Jorben baetens",
-                "score": 0
+                "score": 200
               },
               {
                 "name": "Lander Popieul",
-                "score": 0
+                "score": 162.5
               },
               {
                 "name": "Lukas De Wael",
-                "score": 0
+                "score": 150
               },
               {
                 "name": "Nono van landuyt",
-                "score": 0
+                "score": 225
               }
             ]
           },
@@ -326,35 +334,39 @@
             "results": [
               {
                 "name": "Senne suys",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Arthur Heremans",
-                "score": 0
+                "score": 225
               },
               {
                 "name": "Bastiaan Seyns",
-                "score": 0
+                "score": 112.5
               },
               {
                 "name": "Yaro Marissens",
-                "score": 0
+                "score": 150
               },
               {
                 "name": "Finn Van den Brande",
-                "score": 0
+                "score": 175
               },
               {
                 "name": "Vic Brondel",
-                "score": 0
+                "score": 200
               },
               {
                 "name": "Siebe Suys",
-                "score": 0
+                "score": 137.5
               },
               {
-                "name": "Mate Papp - 6 jaar",
-                "score": 0
+                "name": "Mate Papp",
+                "score": 125
+              },
+              {
+                "name": "Bento Popieul",
+                "score": 162.5
               }
             ]
           },
@@ -362,7 +374,7 @@
             "results": [
               {
                 "name": "Ilana Du Bois",
-                "score": 0
+                "score": 200
               },
               {
                 "name": "Jylli Jae Van Den Broeck",
@@ -370,11 +382,15 @@
               },
               {
                 "name": "Phebe claes",
-                "score": 0
+                "score": 250
               },
               {
                 "name": "Vinciane van Popering",
-                "score": 0
+                "score": 175
+              },
+              {
+                "name": "Gwen Jambé",
+                "score": 225
               }
             ]
           },
@@ -382,19 +398,15 @@
             "results": [
               {
                 "name": "Alessandra Seyns",
-                "score": 0
+                "score": 225
               },
               {
                 "name": "Stella Cappelle De Vos",
-                "score": 0
+                "score": 250
               },
               {
-                "name": "Bento Popieul",
-                "score": 0
-              },
-              {
-                "name": "Gwenael Jambé",
-                "score": 0
+                "name": "Florine Moreel",
+                "score": 200
               }
             ]
           }

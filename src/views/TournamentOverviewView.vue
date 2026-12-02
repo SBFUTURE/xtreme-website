@@ -1,6 +1,6 @@
 <template>
   <main class="min-h-screen bg-xtreme-gradient py-6 md:py-8">
-    <div class="max-w-5xl mx-auto px-6">
+    <div class="mx-auto max-w-7xl px-3 sm:px-5">
       <TournamentOverview />
       <div class="mt-4 mb-8 md:mt-5">
         <div class="ice-card p-5 md:p-7">

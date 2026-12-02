@@ -78,14 +78,14 @@ export default {
           logo: '/Images/Sponsors/Geert_Michiels.png'
         },
         {
-          name: 'Andy Du Bois',
+          name: 'Comar Sport',
           type: 'Hoofdsponsor',
-          logo: '/Images/Sponsors/AndyDuBois.jpg'
+          logo: '/Images/Sponsors/ComarSport.png'
         },
         {
-          name: 'B-Tech Security',
+          name: 'Bloemen en Groendecoratie - Lievens Anne-Marie',
           type: 'Hoofdsponsor',
-          logo: '/Images/Sponsors/B-Tech-Security.jpg'
+          logo: '/Images/Sponsors/Vicky.jpeg'
         },
         {
           name: 'CB IT',
