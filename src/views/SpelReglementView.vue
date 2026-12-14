@@ -23,7 +23,7 @@
           </button>
           <div class="space-y-6 text-gray-200">
             <div>
-              <h2 class="text-2xl font-semibold">Doel van het Xtreme Kampioenschap</h2>
+              <h2 class="text-2xl font-semibold">1. Doel van het Xtreme Kampioenschap</h2>
               <p class="mt-2 text-gray-300">Het Xtreme Kampioenschap is een competitie waarin leden van Xtreme On Ice gedurende het seizoen op een sportieve, eerlijke en leuke manier strijden om de titel van Xtreme Kampioen binnen hun discipline en categorie.</p>
               <p class="mt-2 text-gray-300">Fairplay, respect en sportiviteit staan tijdens het volledige kampioenschap centraal. De resultaten van de verschillende wedstrijddagen worden verzameld in een klassement. Na afloop van het seizoen wordt per discipline en per categorie een Xtreme Kampioen aangeduid op basis van het behaalde puntenaantal.</p>
             </div>
@@ -32,8 +32,7 @@
               <h3 class="text-xl font-semibold">2. Wedstrijddagen</h3>
               <ul class="list-disc list-inside mt-2 text-gray-300">
                 <li>Wedstrijd 1: 11 november 2026 — van 07:00 tot 09:45</li>
-                <li>Wedstrijd 2: Xtreme Night 7 — van 14:00 tot 22:30</li>
-                <li>Wedstrijd 3: 16 mei 2027 — van 15:45 tot 18:45</li>
+                <li>Wedstrijd 2: 16 mei 2027 — van 15:45 tot 18:45</li>
               </ul>
               <p class="mt-2 text-gray-400">De organisatie behoudt het recht om een wedstrijddatum of het programma aan te passen indien omstandigheden dit noodzakelijk maken. Eventuele wijzigingen worden tijdig aan de deelnemers meegedeeld.</p>
             </div>
@@ -55,9 +54,9 @@
               <ul class="list-disc list-inside mt-2 text-gray-300">
                 <li>De beslissing van de scheidsrechter met betrekking tot gemiste obstakels of start-/stoptijden is definitief.</li>
                 <li>Deelnemers moeten te allen tijde controle behouden om botsingen met anderen of de boarding te vermijden.</li>
-                <li>Iedereen krijgt de kans om het parcours 1 à 2 keer te oefenen, afhankelijk van de beschikbare tijd.</li>
+                <li>Iedereen mag het parcours 1 keer uitvoeren om te oefenen.</li>
                 <li>Iedereen heeft 1 kans om een tijd neer te zetten (kwalificatie). De kwalificatie bepaalt de startplaats tijdens de race.</li>
-                <li>De heats worden ingedeeld afhankelijk van het aantal deelnemers.</li>
+                <li>De race is met 3 deelnemers tegelijkertijd; de eerste 2 gaan door naar de volgende ronde.</li>
                 <li>Fair Play: bochten afsnijden of obstakels overslaan kan leiden tot diskwalificatie.</li>
                 <li>De tegenstander hinderen door te duwen, trekken, … kan leiden tot diskwalificatie.</li>
                 <li>Alle obstakels moeten worden uitgevoerd (-16 hoeven de schans niet te nemen).</li>
@@ -69,14 +68,6 @@
               <ul class="list-disc list-inside mt-2 text-gray-300">
                 <li>Elke deelnemer heeft 2 pogingen.</li>
                 <li>Je mag een afstand overslaan door een kruis te geven; faal je daarna, dan telt de laatst succesvol afgelegde afstand.</li>
-                <li>Beginafstand per categorie:
-                  <ul class="list-[circle] list-inside ml-5">
-                    <li>Mannen +16: 4 bananendozen (1,2 m)</li>
-                    <li>Vrouwen +16: 3 bananendozen (1 m)</li>
-                    <li>Mannen -16: 2 groene paaltjes (40 cm)</li>
-                    <li>Vrouwen -16: 1 groen paaltje (20 cm)</li>
-                  </ul>
-                </li>
                 <li>De schaatsen moeten voorbij de dozen landen; diagonale sprongen zijn ongeldig.</li>
                 <li>De sprong is ongeldig als er dozen worden geraakt.</li>
                 <li>Bij de landing moeten de schaatsen als eerste het ijs raken.</li>
@@ -89,14 +80,6 @@
               <ul class="list-disc list-inside mt-2 text-gray-300">
                 <li>Elke deelnemer heeft 2 pogingen per hoogte.</li>
                 <li>Je mag een hoogte overslaan door een kruis te geven; faal je daarna, dan wordt de laatst geslaagde hoogte geregistreerd.</li>
-                <li>Beginhoogtes per categorie:
-                  <ul class="list-[circle] list-inside ml-5">
-                    <li>Mannen +16: 1,20 m</li>
-                    <li>Vrouwen +16: 90 cm</li>
-                    <li>Mannen -16: 70 cm</li>
-                    <li>Vrouwen -16: 60 cm</li>
-                  </ul>
-                </li>
                 <li>Bij de landing moeten de schaatsen als eerste het ijs raken.</li>
                 <li>Bij gelijkspel wordt de laatst gehaalde hoogte gesprongen tot er iemand faalt.</li>
               </ul>
@@ -107,14 +90,6 @@
               <ul class="list-disc list-inside mt-2 text-gray-300">
                 <li>Elke deelnemer heeft 2 pogingen per hoogte.</li>
                 <li>Je mag een hoogte overslaan door een kruis te geven; faal je daarna, dan wordt de laatst geslaagde hoogte geregistreerd.</li>
-                <li>Beginhoogtes per categorie:
-                  <ul class="list-[circle] list-inside ml-5">
-                    <li>Mannen +16: 50 cm</li>
-                    <li>Vrouwen +16: 40 cm</li>
-                    <li>Mannen -16: 30 cm</li>
-                    <li>Vrouwen -16: 20 cm</li>
-                  </ul>
-                </li>
                 <li>Bij de landing moeten de schaatsen als eerste het ijs raken.</li>
                 <li>Bij gelijkspel wordt de laatst gehaalde hoogte gesprongen tot er iemand faalt.</li>
               </ul>
@@ -129,14 +104,14 @@
                 <li>Jongens 16-</li>
                 <li>Meisjes 16-</li>
               </ul>
-              <p class="mt-2 text-gray-400">Deelnemers moeten lid zijn van Xtreme On Ice. Trainers nemen niet deel aan het kampioenschap en worden niet opgenomen in het klassement. Tijdens Xtreme Night 7 kunnen ook externe deelnemers deelnemen aan de wedstrijden; deze deelnemers worden niet opgenomen in het Xtreme Kampioenschap en ontvangen geen punten voor het klassement.</p>
+              <p class="mt-2 text-gray-400">Deelnemers moeten lid zijn van Xtreme On Ice. Trainers nemen niet deel aan het kampioenschap en worden niet opgenomen in het klassement.</p>
               <p class="mt-2 text-gray-400">Voor de leeftijdsindeling wordt gekeken naar de leeftijd die de deelnemer tijdens het seizoen bereikt. Wie tijdens het seizoen 16 jaar wordt, behoort vanaf de start van het seizoen tot de categorie 16+. De categorie blijft gedurende het volledige seizoen ongewijzigd. Het seizoen loopt van 1 september tot 30 juni.</p>
               <p class="mt-2 text-gray-400">De categorie meisjes 16+ en meisjes 16- wordt enkel als afzonderlijke categorie georganiseerd wanneer er meer dan drie deelnemers zijn. Indien er drie of minder deelnemers zijn, worden jongens- en meisjescategorie binnen dezelfde leeftijdscategorie samengevoegd tot één klassement.</p>
             </div>
 
             <div>
               <h3 class="text-xl font-semibold">5. Puntensysteem</h3>
-              <p class="mt-2 text-gray-300">Per discipline kunnen deelnemers tijdens elke wedstrijddag punten verdienen op basis van hun eindpositie. De behaalde punten worden toegevoegd aan het persoonlijke klassement van die discipline en categorie.</p>
+              <p class="mt-2 text-gray-300">Per discipline kunnen deelnemers tijdens elke wedstrijddag punten verdienen op basis van hun eindpositie. De behaalde punten worden toegevoegd aan het persoonlijke klassement van die discipline en categorie. Het maximale eindtotaal per discipline bedraagt 500 punten: 250 punten voor de eerste plaats op beide wedstrijddagen.</p>
 
               <div class="mt-4 overflow-x-auto">
                 <table class="w-full text-sm table-auto border-collapse">
@@ -171,18 +146,19 @@
             <div>
               <h3 class="text-xl font-semibold">6. Niet-deelname en diskwalificatie</h3>
               <p class="mt-2 text-gray-300">Een deelnemer die niet deelneemt aan een wedstrijddag ontvangt voor die wedstrijd geen punten (0 punten). Een deelnemer die wordt gediskwalificeerd ontvangt eveneens 0 punten voor die discipline.</p>
-              <p class="mt-2 text-gray-300">Een deelnemer mag kampioen worden wanneer die slechts aan één of twee van de drie wedstrijddagen heeft deelgenomen. Er geldt geen minimumaantal deelnames. Om kampioen te worden, moet de deelnemer na afloop van de drie wedstrijddagen het hoogste totale puntenaantal binnen de betreffende discipline en categorie hebben.</p>
-              <p class="mt-2 text-gray-400">Voorbeeld: een deelnemer behaalt 200 punten tijdens wedstrijd 1, neemt niet deel aan wedstrijd 2 en behaalt 175 punten tijdens wedstrijd 3. Het eindtotaal bedraagt dan 375 punten.</p>
+              <p class="mt-2 text-gray-300">Een deelnemer mag kampioen worden wanneer die slechts aan één van de twee wedstrijddagen heeft deelgenomen. Er geldt geen minimumaantal deelnames. Om kampioen te worden, moet de deelnemer na afloop van de twee wedstrijddagen het hoogste totale puntenaantal binnen de betreffende discipline en categorie hebben.</p>
+              <p class="mt-2 text-gray-400">Voorbeeld: een deelnemer behaalt 200 punten tijdens wedstrijd 1 en neemt niet deel aan wedstrijd 2. Het eindtotaal bedraagt dan 200 + 0 = 200 punten.</p>
             </div>
 
             <div>
               <h3 class="text-xl font-semibold">7. Gelijke stand in het eindklassement</h3>
-              <p class="mt-2 text-gray-300">Wanneer twee of meer deelnemers na de drie wedstrijddagen hetzelfde totaal aantal punten hebben, wordt de eindrangschikking bepaald aan de hand van het aantal behaalde hoogste plaatsen tijdens de drie wedstrijddagen. De deelnemer die het vaakst de hoogste plaats heeft behaald, eindigt boven de andere deelnemer. Indien de gelijke stand niet kan worden opgelost op basis van deze criteria, beslist de organisatie over een passende aanvullende tiebreak.</p>
+              <p class="mt-2 text-gray-300">Wanneer twee of meer deelnemers na de twee wedstrijddagen hetzelfde totaal aantal punten hebben, wordt de eindrangschikking bepaald aan de hand van het aantal behaalde eerste plaatsen tijdens beide wedstrijddagen. De deelnemer die vaker als eerste is geëindigd, eindigt boven de andere deelnemer. Indien de gelijke stand daardoor niet kan worden opgelost, beslist de organisatie over een passend aanvullend beslissingscriterium.</p>
+              <p class="mt-2 text-gray-400">Voorbeeld: deelnemer A behaalt 250 + 200 = 450 punten met één eerste plaats; deelnemer B behaalt 225 + 225 = 450 punten zonder een eerste plaats. Deelnemer A eindigt dan hoger.</p>
             </div>
 
             <div>
               <h3 class="text-xl font-semibold">8. Xtreme Kampioen</h3>
-              <p class="mt-2 text-gray-300">Na de derde en laatste wedstrijddag worden de punten van alle drie de wedstrijddagen opgeteld. De deelnemer met het hoogste totaal aantal punten wordt uitgeroepen tot Xtreme Kampioen van de betreffende discipline en categorie.</p>
+              <p class="mt-2 text-gray-300">Na de laatste wedstrijddag worden de punten van beide wedstrijddagen opgeteld. De deelnemer met het hoogste totaal aantal punten wordt uitgeroepen tot Xtreme Kampioen van de betreffende discipline en categorie.</p>
             </div>
 
             <div>
